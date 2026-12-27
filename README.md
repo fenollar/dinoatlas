@@ -1,5 +1,7 @@
 # DinoAtlas (plugin de QGIS)
 
+https://doi.org/10.5281/zenodo.25690335
+
 Explora los fósiles de dinosaurios y la forma de la Tierra en cada época del Mesozoico, directamente en QGIS.
 
 *Explore dinosaur fossils and the shape of the Earth in each age of the Mesozoic, right inside QGIS.*
