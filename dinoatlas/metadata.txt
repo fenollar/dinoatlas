@@ -1,0 +1,27 @@
+[general]
+name=DinoAtlas
+qgisMinimumVersion=3.22
+description=Explore dinosaur fossils and the shape of the Earth in each age of the Mesozoic. / Explora los fósiles de dinosaurios y la forma de la Tierra en cada época del Mesozoico.
+version=0.1
+author=Alejandro Fenollar Rueda, Daniel Ibarra Marinas
+email=alejandrofenollar98@gmail.com
+
+about=DinoAtlas brings dinosaur fossil records (Paleobiology Database) and ancient coastlines (GPlates Web Service, PALEOMAP model) into QGIS. Move a time slider through the 26 stages from the Carnian (Late Triassic) to the Maastrichtian (end of the Cretaceous) and see continents, seas and fossils in their ancient positions, which dinosaur group dominated each area, and an info card with a Wikipedia picture for each fossil. Spanish and English interface. Data are downloaded on first use and stored locally in a GeoPackage. No external Python dependencies.
+    DinoAtlas trae a QGIS los registros de fósiles de dinosaurios (Paleobiology Database) y las costas antiguas (GPlates Web Service, modelo PALEOMAP). Con un deslizador de tiempo se recorren los 26 pisos desde el Carniense hasta el Maastrichtiense y se ven los continentes, los mares y los fósiles en su posición antigua, qué grupo dominaba en cada zona y una ficha con imagen de Wikipedia de cada fósil. Interfaz en español e inglés.
+    Authors / Autores: Alejandro Fenollar Rueda and / y Daniel Ibarra Marinas.
+    Credits: Paleobiology Database (paleobiodb.org); GPlates Web Service (EarthByte) with the PALEOMAP model (C. R. Scotese); images from Wikipedia / Wikimedia Commons with the licence shown on each. Unofficial plugin, not affiliated with these projects.
+
+tracker=https://github.com/fenollar/dinoatlas/issues
+repository=https://github.com/fenollar/dinoatlas
+homepage=https://github.com/fenollar/dinoatlas
+
+hasProcessingProvider=no
+changelog=0.1 - First version: time slider by stage, ancient coastlines, fossils in ancient position, dominant-group hexagons, continent and sea names, info cards with Wikipedia and Wikimedia Commons reconstructions, layer actions to open them, Spanish/English interface.
+
+tags=dinosaurs, dinosaur, fossils, paleontology, palaeontology, paleogeography, gplates, mesozoic, education, time, history, geology
+
+category=Plugins
+icon=icon.png
+experimental=True
+deprecated=False
+server=False
