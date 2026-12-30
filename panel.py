@@ -18,7 +18,7 @@ from .ficha import HerramientaFicha, DialogoFicha
 
 PISO_INICIAL = 12   # Kimmeridgiense
 INTERVALO_MS = 1600
-VERSION = "0.1"
+VERSION = "0.1.1"
 REPO = "https://github.com/fenollar/dinoatlas"
 
 
